@@ -2,6 +2,16 @@
 
 All notable changes to `robyajo/pasak` will be documented in this file.
 
+## [1.8.0] - 2026-11-15
+
+### Changed & Infrastructure
+
+- **Migrasi Alamat Resmi Portal Dokumentasi ke `pasak-security.duckdns.org`**:
+  - Memperbarui tautan versi dan dokumentasi pada bilah samping (sidebar) layout dasbor Blade (`stubs/blade/pages/pasak/layout.blade.php`, `ring/pasak-yes/resources/views/pages/pasak/layout.blade.php`) ke rujukan terpusat `https://pasak-security.duckdns.org/docs/pasak-security-monitor`.
+  - Memperbarui tautan dokumentasi pada spanduk pengumuman dan modal informasi keamanan (`src/Http/Middleware/PasakInjectAnnouncementBanner.php`).
+  - Menyelaraskan basis URL dokumentasi (`DOCS_BASE`) pada perintah konsol `pasak:install` (`src/Console/Commands/PasakInstallCommand.php`) dan panduan rujukan `pasak:upgrade` (`src/Console/Commands/PasakUpgradeCommand.php`).
+  - Menyelaraskan seluruh dokumen skill AI (`.agents/skills/pasak/SKILL.md`, `.agents/skills/docs-sync/SKILL.md`, `stubs/skills/pasak/SKILL.md`, dan `AGENTS.md`) ke alamat portal dokumentasi aktif.
+
 ## [1.7.15] - 2026-11-12
 
 ### Added

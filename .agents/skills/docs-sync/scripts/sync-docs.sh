@@ -3,7 +3,7 @@ set -e
 
 # ==============================================================================
 # sync-docs.sh — Pasak Suite Docs Sync Helper
-# Portal: https://pasak.is-a.dev/docs/pasak-security-monitor
+# Portal: https://pasak-security.duckdns.org/docs/pasak-security-monitor
 # API:    https://pasak-api.vercel.app/api/v1/docs
 # ==============================================================================
 
@@ -30,9 +30,9 @@ usage() {
     echo "  delete <slug> [product]     Hapus dokumen dari Neon DB"
     echo ""
     echo "Target Produk:"
-    echo "  - pasak-security-monitor (default) -> https://pasak.is-a.dev/docs/pasak-security-monitor"
-    echo "  - pasak-sentinel                   -> https://pasak.is-a.dev/docs/pasak-sentinel"
-    echo "  - core                             -> https://pasak.is-a.dev/docs/core"
+    echo "  - pasak-security-monitor (default) -> https://pasak-security.duckdns.org/docs/pasak-security-monitor"
+    echo "  - pasak-sentinel                   -> https://pasak-security.duckdns.org/docs/pasak-sentinel"
+    echo "  - core                             -> https://pasak-security.duckdns.org/docs/core"
     exit 1
 }
 
@@ -93,7 +93,7 @@ case "$CMD" in
             -d "$PAYLOAD" | jq .
 
         echo "==> Verifikasi di portal publik:"
-        echo "    https://pasak.is-a.dev/docs/$PROD/$SLUG"
+        echo "    https://pasak-security.duckdns.org/docs/$PROD/$SLUG"
         ;;
 
     raw-push)
@@ -125,7 +125,7 @@ case "$CMD" in
             -d "$PAYLOAD" | jq .
 
         echo "==> Verifikasi di portal publik:"
-        echo "    https://pasak.is-a.dev/docs/$PROD/$SLUG"
+        echo "    https://pasak-security.duckdns.org/docs/$PROD/$SLUG"
         ;;
 
     delete)

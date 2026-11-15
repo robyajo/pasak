@@ -1,0 +1,29 @@
+{
+    "date": "2026-11-15",
+    "type": "deploy",
+    "title": {
+        "id": "Pembaruan alamat resmi portal dokumentasi dan integrasi rujukan dasbor",
+        "en": "Official documentation portal address update and dashboard reference integration"
+    },
+    "body": {
+        "id": "Alamat resmi portal panduan dan dokumentasi dialihkan secara langsung ke alamat baru pasak-security.duckdns.org dengan jalur rujukan panduan terpusat, sehingga seluruh tautan pintas di bilah samping dasbor pemantauan serta spanduk informasi mengarah langsung ke panduan terbaru tanpa kendala akses.",
+        "en": "The official guide and documentation portal has transitioned to the updated pasak-security.duckdns.org address with centralized reference paths, ensuring all quick links in the monitoring dashboard sidebar and informative banners lead directly to the latest guides without access issues."
+    },
+    "items": [
+        {
+            "type": "deploy",
+            "id": "Peralihan alamat utama portal dokumentasi ke pasak-security.duckdns.org untuk menjamin keandalan akses panduan teknis secara berkesinambungan.",
+            "en": "Migration of the primary documentation portal address to pasak-security.duckdns.org to ensure uninterrupted access to technical guides."
+        },
+        {
+            "type": "improvement",
+            "id": "Pembaruan tautan rujukan pada bilah sisi bagian bawah dasbor pemantauan agar pengguna dapat membuka dokumentasi modul secara instan dalam satu klik.",
+            "en": "Updated the reference link at the bottom of the monitoring dashboard sidebar so users can open module documentation instantly in one click."
+        },
+        {
+            "type": "improvement",
+            "id": "Penyelarasan seluruh tautan bantuan dan spanduk informasi di dalam sistem ke alamat portal dokumentasi aktif.",
+            "en": "Harmonization of all help links and information banners across the system to the active documentation portal address."
+        }
+    ]
+}

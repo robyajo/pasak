@@ -33,7 +33,7 @@ class PasakService
     /**
      * Versi paket Pasak (Bulwark).
      */
-    public const VERSION = '1.7.15';
+    public const VERSION = '1.8.0';
 
     /**
      * Rentang waktu yang didukung grafik tren serangan.

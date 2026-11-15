@@ -10,19 +10,19 @@ metadata:
 
 `robyajo/pasak` (Bulwark) is an enterprise-grade, headless self-hosted Web Application Firewall (WAF), threat detection engine, and security auditing toolkit for Laravel applications.
 
-> 📖 **Authoritative Documentation**: Complete 26-chapter guides and interactive portal at [https://pasak.is-a.dev/docs/pasak-security-monitor](https://pasak.is-a.dev/docs/pasak-security-monitor) and offline in [`documents/`](../../documents/) and [`documents/index.html`](../../documents/index.html).
+> 📖 **Authoritative Documentation**: Complete 26-chapter guides and interactive portal at [https://pasak-security.duckdns.org/docs/pasak-security-monitor](https://pasak-security.duckdns.org/docs/pasak-security-monitor) and offline in [`documents/`](../../documents/) and [`documents/index.html`](../../documents/index.html).
 >
-> **Direct Documentation Chapters (`https://pasak.is-a.dev/docs/pasak-security-monitor`)**:
+> **Direct Documentation Chapters (`https://pasak-security.duckdns.org/docs/pasak-security-monitor`)**:
 >
-> - 🚀 [Installation & Quickstart](https://pasak.is-a.dev/docs/pasak-security-monitor/getting-started/installation/)
-> - ⚙️ [Configuration Guide](https://pasak.is-a.dev/docs/pasak-security-monitor/getting-started/configuration/)
-> - 🛡️ [Threat Detection Engine](https://pasak.is-a.dev/docs/pasak-security-monitor/core-architecture/threat-detection-engine/)
-> - 📱 [Device Quarantine & Proxies](https://pasak.is-a.dev/docs/pasak-security-monitor/core-architecture/device-quarantine/)
-> - 🔒 [Server Security & Webshell Scanning](https://pasak.is-a.dev/docs/pasak-security-monitor/security-modules/server-security-and-webshells/)
-> - 📊 [Access Log Streaming](https://pasak.is-a.dev/docs/pasak-security-monitor/security-modules/access-log-streaming/)
-> - 🌐 [REST API Reference](https://pasak.is-a.dev/docs/pasak-security-monitor/api-reference/api-overview/)
-> - 🎨 [Custom Host Dashboard & API (Zero Vendor Edit)](https://pasak.is-a.dev/docs/pasak-security-monitor/integration-guides/custom-dashboard-dan-api-tanpa-ubah-vendor/)
-> - 🧱 [Nginx Hardening](https://pasak.is-a.dev/docs/pasak-security-monitor/webserver-hardening/nginx-hardened-waf/) & [Apache .htaccess Hardening](https://pasak.is-a.dev/docs/pasak-security-monitor/webserver-hardening/apache-htaccess-hardening/)
+> - 🚀 [Installation & Quickstart](https://pasak-security.duckdns.org/docs/pasak-security-monitor/getting-started/installation/)
+> - ⚙️ [Configuration Guide](https://pasak-security.duckdns.org/docs/pasak-security-monitor/getting-started/configuration/)
+> - 🛡️ [Threat Detection Engine](https://pasak-security.duckdns.org/docs/pasak-security-monitor/core-architecture/threat-detection-engine/)
+> - 📱 [Device Quarantine & Proxies](https://pasak-security.duckdns.org/docs/pasak-security-monitor/core-architecture/device-quarantine/)
+> - 🔒 [Server Security & Webshell Scanning](https://pasak-security.duckdns.org/docs/pasak-security-monitor/security-modules/server-security-and-webshells/)
+> - 📊 [Access Log Streaming](https://pasak-security.duckdns.org/docs/pasak-security-monitor/security-modules/access-log-streaming/)
+> - 🌐 [REST API Reference](https://pasak-security.duckdns.org/docs/pasak-security-monitor/api-reference/api-overview/)
+> - 🎨 [Custom Host Dashboard & API (Zero Vendor Edit)](https://pasak-security.duckdns.org/docs/pasak-security-monitor/integration-guides/custom-dashboard-dan-api-tanpa-ubah-vendor/)
+> - 🧱 [Nginx Hardening](https://pasak-security.duckdns.org/docs/pasak-security-monitor/webserver-hardening/nginx-hardened-waf/) & [Apache .htaccess Hardening](https://pasak-security.duckdns.org/docs/pasak-security-monitor/webserver-hardening/apache-htaccess-hardening/)
 
 ---
 

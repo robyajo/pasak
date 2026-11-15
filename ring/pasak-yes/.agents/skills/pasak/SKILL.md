@@ -10,19 +10,19 @@ metadata:
 
 This application is protected by **`robyajo/pasak`** (Bulwark), an enterprise-grade, standalone, headless self-hosted Web Application Firewall (WAF) and security auditing toolkit for Laravel applications.
 
-> 📖 **Official Online Documentation Portal**: [https://pasak.is-a.dev/](https://pasak.is-a.dev/)  
+> 📖 **Official Online Documentation Portal**: [https://pasak-security.duckdns.org/docs/pasak-security-monitor](https://pasak-security.duckdns.org/docs/pasak-security-monitor)  
 > Panduan lengkap 26 bab, diagram arsitektur interaktif, peta ancaman realtime, REST API contract, dan resep produksi.
 >
-> **Rujukan Cepat Dokumentasi Online (`https://pasak.is-a.dev/`)**:
-> - 🚀 [Panduan Instalasi & Pengaturan Awal](https://pasak.is-a.dev/getting-started/installation/)
-> - ⚙️ [Konfigurasi Lengkap `config/pasak.php` & `.env`](https://pasak.is-a.dev/getting-started/configuration/)
-> - 🛡️ [Mesin Deteksi Ancaman & Tanda Tangan ReDoS](https://pasak.is-a.dev/core-architecture/threat-detection-engine/)
-> - 📱 [Device Quarantine & Resolusi Reverse Proxy](https://pasak.is-a.dev/core-architecture/device-quarantine/)
-> - 🔒 [Audit Keamanan Server & Integritas Berkas](https://pasak.is-a.dev/security-modules/server-security-and-webshells/)
-> - 📊 [Streaming Access Log Parser (< 15MB RAM)](https://pasak.is-a.dev/security-modules/access-log-streaming/)
-> - 🌐 [Kontrak REST API & JSON Envelope](https://pasak.is-a.dev/api-reference/api-overview/)
-> - 🎨 [Custom Dashboard & API Host (Tanpa Ubah Vendor)](https://pasak.is-a.dev/integration-guides/custom-dashboard-dan-api-tanpa-ubah-vendor/)
-> - 🧱 [Hardening Webserver Nginx](https://pasak.is-a.dev/webserver-hardening/nginx-hardened-waf/) & [Apache .htaccess](https://pasak.is-a.dev/webserver-hardening/apache-htaccess-hardening/)
+> **Rujukan Cepat Dokumentasi Online (`https://pasak-security.duckdns.org/docs/pasak-security-monitor`)**:
+> - 🚀 [Panduan Instalasi & Pengaturan Awal](https://pasak-security.duckdns.org/docs/pasak-security-monitor/getting-started/installation/)
+> - ⚙️ [Konfigurasi Lengkap `config/pasak.php` & `.env`](https://pasak-security.duckdns.org/docs/pasak-security-monitor/getting-started/configuration/)
+> - 🛡️ [Mesin Deteksi Ancaman & Tanda Tangan ReDoS](https://pasak-security.duckdns.org/docs/pasak-security-monitor/core-architecture/threat-detection-engine/)
+> - 📱 [Device Quarantine & Resolusi Reverse Proxy](https://pasak-security.duckdns.org/docs/pasak-security-monitor/core-architecture/device-quarantine/)
+> - 🔒 [Audit Keamanan Server & Integritas Berkas](https://pasak-security.duckdns.org/docs/pasak-security-monitor/security-modules/server-security-and-webshells/)
+> - 📊 [Streaming Access Log Parser (< 15MB RAM)](https://pasak-security.duckdns.org/docs/pasak-security-monitor/security-modules/access-log-streaming/)
+> - 🌐 [Kontrak REST API & JSON Envelope](https://pasak-security.duckdns.org/docs/pasak-security-monitor/api-reference/api-overview/)
+> - 🎨 [Custom Dashboard & API Host (Tanpa Ubah Vendor)](https://pasak-security.duckdns.org/docs/pasak-security-monitor/integration-guides/custom-dashboard-dan-api-tanpa-ubah-vendor/)
+> - 🧱 [Hardening Webserver Nginx](https://pasak-security.duckdns.org/docs/pasak-security-monitor/webserver-hardening/nginx-hardened-waf/) & [Apache .htaccess](https://pasak-security.duckdns.org/docs/pasak-security-monitor/webserver-hardening/apache-htaccess-hardening/)
 
 ---
 

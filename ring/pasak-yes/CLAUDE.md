@@ -163,7 +163,7 @@ This project has domain-specific skills available in `**/skills/**`. You MUST ac
 
 This application is protected by **`robyajo/pasak`** (Bulwark), a standalone headless Web Application Firewall (WAF) and security toolkit for Laravel.
 
-- **Official Online Documentation**: https://pasak.is-a.dev/
+- **Official Online Documentation**: https://pasak-security.duckdns.org/docs/pasak-security-monitor
 
 ### 1. Skills Activation
 - Activate the **`pasak`** skill (`.agents/skills/pasak/SKILL.md`) whenever writing, refactoring, or testing WAF rules, IP blocking, custom security dashboards, REST APIs, or server audits.

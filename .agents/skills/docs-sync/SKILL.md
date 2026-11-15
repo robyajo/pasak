@@ -1,28 +1,28 @@
 ---
 name: docs-sync
-description: "ACTIVATE setiap kali selesai mengerjakan perubahan kode, perbaikan bug, atau penambahan fitur di repositori Pasak Suite (pasak, pasak-sentinel, dashboard, pasak-api). Kelola dokumentasi teknis produk via CRUD API /api/v1/docs di Pasak API (Neon Serverless PostgreSQL): baca, tambah, perbarui (update), dan hapus dokumen markdown/mdx secara otomatis agar dokumentasi publik di https://pasak.is-a.dev/docs/pasak-security-monitor selalu akurat dan sinkron."
+description: "ACTIVATE setiap kali selesai mengerjakan perubahan kode, perbaikan bug, atau penambahan fitur di repositori Pasak Suite (pasak, pasak-sentinel, dashboard, pasak-api). Kelola dokumentasi teknis produk via CRUD API /api/v1/docs di Pasak API (Neon Serverless PostgreSQL): baca, tambah, perbarui (update), dan hapus dokumen markdown/mdx secara otomatis agar dokumentasi publik di https://pasak-security.duckdns.org/docs/pasak-security-monitor selalu akurat dan sinkron."
 ---
 
 # Docs Sync — Otomasi Pembaruan Dokumentasi Teknis Pasak Suite (Neon PostgreSQL)
 
 Aturan dan panduan alur kerja bagi AI Agent untuk memperbarui atau menambahkan dokumentasi teknis produk secara langsung ke database **Neon PostgreSQL** melalui REST API CRUD di **Pasak Cloud API** (`https://pasak-api.vercel.app/api/v1/docs`). Dokumentasi yang disimpan di database langsung ditampilkan di portal web publik:
 
-- **Pasak Security Monitor**: [https://pasak.is-a.dev/docs/pasak-security-monitor](https://pasak.is-a.dev/docs/pasak-security-monitor)
-- **Pasak Sentinel**: [https://pasak.is-a.dev/docs/pasak-sentinel](https://pasak.is-a.dev/docs/pasak-sentinel)
-- **Core Platform**: [https://pasak.is-a.dev/docs/core](https://pasak.is-a.dev/docs/core)
+- **Pasak Security Monitor**: [https://pasak-security.duckdns.org/docs/pasak-security-monitor](https://pasak-security.duckdns.org/docs/pasak-security-monitor)
+- **Pasak Sentinel**: [https://pasak-security.duckdns.org/docs/pasak-sentinel](https://pasak-security.duckdns.org/docs/pasak-sentinel)
+- **Core Platform**: [https://pasak-security.duckdns.org/docs/core](https://pasak-security.duckdns.org/docs/core)
 
 ## Konfigurasi Lingkungan (Wajib Ada)
 
 - **Portal Web Dokumentasi Publik**:
-  - `pasak-security-monitor`: `https://pasak.is-a.dev/docs/pasak-security-monitor`
-  - Dokumen bab spesifik: `https://pasak.is-a.dev/docs/pasak-security-monitor/<SLUG>`
+  - `pasak-security-monitor`: `https://pasak-security.duckdns.org/docs/pasak-security-monitor`
+  - Dokumen bab spesifik: `https://pasak-security.duckdns.org/docs/pasak-security-monitor/<SLUG>`
 - **API Endpoint**: `https://pasak-api.vercel.app/api/v1/docs` (atau `http://localhost:3000/api/v1/docs` saat pengembangan lokal `pasak-api`).
 - **Kunci Akses**: Header `X-Docs-Key` — dibaca dari berkas `.DOCS_SYNC_KEY` di folder skill ini (`DOCS_SYNC_KEY=psk_docs_live_sync_key_9f8e7d:...`).
 - **Database Backend**: Neon Serverless PostgreSQL (`docs` table di branch `production`).
 - **Target Produk**:
-  - `pasak-security-monitor`: Dokumentasi paket Laravel WAF (`content/pasak-security-monitor/docs/` -> web: `https://pasak.is-a.dev/docs/pasak-security-monitor`).
-  - `pasak-sentinel`: Dokumentasi daemon Linux Go & kernel nftables (`content/pasak-sentinel/docs/` -> web: `https://pasak.is-a.dev/docs/pasak-sentinel`).
-  - `core`: Dokumentasi arsitektur platform suite & cloud console (`content/docs/` -> web: `https://pasak.is-a.dev/docs/core`).
+  - `pasak-security-monitor`: Dokumentasi paket Laravel WAF (`content/pasak-security-monitor/docs/` -> web: `https://pasak-security.duckdns.org/docs/pasak-security-monitor`).
+  - `pasak-sentinel`: Dokumentasi daemon Linux Go & kernel nftables (`content/pasak-sentinel/docs/` -> web: `https://pasak-security.duckdns.org/docs/pasak-sentinel`).
+  - `core`: Dokumentasi arsitektur platform suite & cloud console (`content/docs/` -> web: `https://pasak-security.duckdns.org/docs/core`).
 
 ---
 
@@ -157,10 +157,10 @@ Setelah membuat, mengubah, atau menghapus dokumen:
    ```
 2. Pastikan respons berstatus `200 OK` dan data tersimpan di Neon PostgreSQL.
 3. Kunjungi URL halaman web publik:
-   - **Halaman Utama Dokumentasi**: [https://pasak.is-a.dev/docs/pasak-security-monitor](https://pasak.is-a.dev/docs/pasak-security-monitor)
-   - **Dokumen Bab**: `https://pasak.is-a.dev/docs/pasak-security-monitor/<SLUG>`
-     (contoh: `https://pasak.is-a.dev/docs/pasak-security-monitor/getting-started/installation`)
-   - Untuk Sentinel: `https://pasak.is-a.dev/docs/pasak-sentinel/<SLUG>`
+   - **Halaman Utama Dokumentasi**: [https://pasak-security.duckdns.org/docs/pasak-security-monitor](https://pasak-security.duckdns.org/docs/pasak-security-monitor)
+   - **Dokumen Bab**: `https://pasak-security.duckdns.org/docs/pasak-security-monitor/<SLUG>`
+     (contoh: `https://pasak-security.duckdns.org/docs/pasak-security-monitor/getting-started/installation`)
+   - Untuk Sentinel: `https://pasak-security.duckdns.org/docs/pasak-sentinel/<SLUG>`
 
 ---
 
