@@ -24,6 +24,11 @@
             "type": "improvement",
             "id": "Penyelarasan seluruh tautan bantuan dan spanduk informasi di dalam sistem ke alamat portal dokumentasi aktif.",
             "en": "Harmonization of all help links and information banners across the system to the active documentation portal address."
+        },
+        {
+            "type": "fix",
+            "id": "Penyempurnaan validasi koordinat lokasi server dan ketahanan inspeksi unduhan berkas mencurigakan pada audit keamanan.",
+            "en": "Refined server location coordinate validation and hardened suspicious file download inspection checks in security auditing."
         }
     ]
 }

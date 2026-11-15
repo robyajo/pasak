@@ -127,8 +127,9 @@ class PasakServerController extends Controller
         ]);
 
         $filePath = $validated['file_path'];
+        $fileInfo = $server->getSuspiciousFileForDownload($filePath);
 
-        if (! $server->isInspectable($filePath)) {
+        if (! $fileInfo) {
             return back()->with('toast', [
                 'type' => 'error',
                 'message' => __(
@@ -137,7 +138,7 @@ class PasakServerController extends Controller
             ]);
         }
 
-        $fullPath = base_path($filePath);
+        $fullPath = $fileInfo['absolute_path'];
 
         if (! is_file($fullPath) || ! is_readable($fullPath)) {
             return back()->with('toast', [
@@ -237,14 +238,10 @@ class PasakServerController extends Controller
 
         PasakSetting::setServerLocation(
             $validated['server_location_name'] ?? null,
-            isset($validated['server_latitude']) &&
-            $validated['server_latitude'] !== '' &&
-            $validated['server_latitude'] !== null
+            isset($validated['server_latitude']) && (string) $validated['server_latitude'] !== ''
                 ? (float) $validated['server_latitude']
                 : null,
-            isset($validated['server_longitude']) &&
-            $validated['server_longitude'] !== '' &&
-            $validated['server_longitude'] !== null
+            isset($validated['server_longitude']) && (string) $validated['server_longitude'] !== ''
                 ? (float) $validated['server_longitude']
                 : null,
             $tz !== '' ? $tz : null,

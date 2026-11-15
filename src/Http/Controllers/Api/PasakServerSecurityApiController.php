@@ -173,14 +173,10 @@ class PasakServerSecurityApiController extends Controller
 
         PasakSetting::setServerLocation(
             $validated['server_location_name'] ?? null,
-            isset($validated['server_latitude']) &&
-            $validated['server_latitude'] !== '' &&
-            $validated['server_latitude'] !== null
+            isset($validated['server_latitude']) && (string) $validated['server_latitude'] !== ''
                 ? (float) $validated['server_latitude']
                 : null,
-            isset($validated['server_longitude']) &&
-            $validated['server_longitude'] !== '' &&
-            $validated['server_longitude'] !== null
+            isset($validated['server_longitude']) && (string) $validated['server_longitude'] !== ''
                 ? (float) $validated['server_longitude']
                 : null,
             $tz !== '' ? $tz : null,

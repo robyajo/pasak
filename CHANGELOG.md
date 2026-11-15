@@ -2,6 +2,14 @@
 
 All notable changes to `robyajo/pasak` will be documented in this file.
 
+## [1.8.1] - 2026-11-15
+
+### Fixed & Maintenance
+
+- **Penyempurnaan Analisis Statis PHPStan & Inspeksi Unduhan Berkas**:
+  - Menambahkan method `PasakServerSecurityService::isInspectable()` dan memanfaatkan objek hasil `getSuspiciousFileForDownload()` di `PasakServerController::downloadSuspiciousFile()`.
+  - Memperbaiki evaluasi perbandingan tipe koordinat latitude/longitude server pada `PasakServerController` dan `PasakServerSecurityApiController` guna mengeliminasi peringatan redundan PHPStan.
+
 ## [1.8.0] - 2026-11-15
 
 ### Changed & Infrastructure

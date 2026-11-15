@@ -2004,6 +2004,14 @@ class PasakServerSecurityService
     }
 
     /**
+     * Memeriksa apakah suatu berkas berada di dalam cakupan pemindaian dan aman diinspeksi/diunduh.
+     */
+    public function isInspectable(string $relativePath): bool
+    {
+        return $this->getSuspiciousFileForDownload($relativePath) !== null;
+    }
+
+    /**
      * Memeriksa apakah suatu berkas dikecualikan dari pemindaian berkas mencurigakan / webshell.
      */
     public function isExcludedFromSuspiciousScan(string $relative): bool
